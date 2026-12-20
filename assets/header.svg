@@ -1,28 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-labelledby="t d">
-  <title id="t">Om Nagpure, AI &amp; ML Engineering Student</title>
-  <desc id="d">I build AI tools that are tested, explainable and actually shipped. om_nagpure; applied ML · LLM agents · full-stack; Pune, India</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 266" width="900" height="266" role="img" aria-labelledby="t d">
+  <title id="t">Om Nagpure, AI and ML engineering student</title>
+  <desc id="d">I build AI tools that are tested, explainable and actually shipped.</desc>
+  <defs>
+    <radialGradient id="au1" cx="18%" cy="10%" r="55%"><stop offset="0" stop-color="#14B8A6" stop-opacity=".22"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="au2" cx="85%" cy="95%" r="55%"><stop offset="0" stop-color="#F97316" stop-opacity=".16"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14B8A6"/><stop offset=".5" stop-color="#3B82F6"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+  </defs>
   <defs>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#141419" stroke-width="1"/></pattern>
-    <radialGradient id="glow" cx="85%" cy="0%" r="70%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".07"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
-    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#71717A"/></marker>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+    <radialGradient id="glow" cx="88%" cy="0%" r="75%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx="0%" cy="100%" r="60%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".08"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#FFFFFF"/></marker>
+    <clipPath id="card"><rect width="900" height="266" rx="16"/></clipPath>
   </defs>
-  <rect width="900" height="270" rx="16" fill="#0B0B0E"/>
-  <rect width="900" height="270" rx="16" fill="url(#grid)"/>
-  <rect width="900" height="270" rx="16" fill="url(#glow)"/>
-  <rect x=".5" y=".5" width="899" height="269" rx="16" fill="none" stroke="#2A2A33"/>
-  <rect x="48" y="58" width="28" height="3" fill="#FAFAFA"/>
-  <text x="48" y="90" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" letter-spacing="3" fill="#A1A1AA">AI &amp; ML ENGINEERING STUDENT</text>
-  <text x="46" y="148" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5" fill="#FAFAFA">Om Nagpure</text>
-  <text x="48" y="186" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#A1A1AA">I build AI tools that are tested, explainable and actually shipped.</text>
-  <circle cx="53" cy="222" r="4" fill="#FAFAFA"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
-  <text x="66" y="226" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#71717A">building in public · github.com/omnagpure</text>
-  <rect x="560" y="52" width="300" height="168" rx="12" fill="#16161B" stroke="#2A2A33"/>
-  <circle cx="578" cy="70" r="4" fill="#3F3F46"/><circle cx="592" cy="70" r="4" fill="#3F3F46"/><circle cx="606" cy="70" r="4" fill="#3F3F46"/>
-  <line x1="560" y1="86" x2="860" y2="86" stroke="#2A2A33"/>
-  <text x="578" y="110" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#71717A" xml:space="preserve"><tspan fill="#A1A1AA">$ </tspan>whoami</text>
-  <text x="578" y="130" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#D4D4D8" xml:space="preserve">  om_nagpure</text>
-  <text x="578" y="150" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#71717A" xml:space="preserve"><tspan fill="#A1A1AA">$ </tspan>cat focus.txt</text>
-  <text x="578" y="170" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#D4D4D8" xml:space="preserve">  applied ML · LLM agents · full-stack</text>
-  <text x="578" y="190" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#71717A" xml:space="preserve"><tspan fill="#A1A1AA">$ </tspan>cat location.txt</text>
-  <text x="578" y="210" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#D4D4D8" xml:space="preserve">  Pune, India</text>
+  <rect width="900" height="266" rx="16" fill="#0B0B0E"/>
+  <rect width="900" height="266" rx="16" fill="url(#grid)"/>
+  <rect x=".5" y=".5" width="899" height="265" rx="16" fill="none" stroke="#2A2A33"/>
+  <rect width="900" height="266" rx="16" fill="url(#au1)"/>
+  <rect width="900" height="266" rx="16" fill="url(#au2)"/>
+  <text x="450" y="62" text-anchor="middle" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" letter-spacing="3" fill="#A1A1AA">AI &amp; ML ENGINEERING STUDENT  ·  PUNE, INDIA</text>
+  <text x="450" y="124" text-anchor="middle" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#FAFAFA">Om Nagpure</text>
+  <rect x="390" y="152" width="120" height="4" rx="2" fill="url(#bar)"/>
+  <text x="450" y="186" text-anchor="middle" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#D4D4D8">I build AI tools that are tested, explainable and actually shipped.</text>
+  <rect x="208.3" y="206" width="103.0" height="28" rx="14" fill="#16161B" stroke="#2A2A33"/>
+  <circle cx="223.3" cy="220" r="4" fill="#3B82F6"/>
+  <text x="234.3" y="224.5" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="12.5" fill="#D4D4D8">Applied ML</text>
+  <rect x="321.3" y="206" width="103.0" height="28" rx="14" fill="#16161B" stroke="#2A2A33"/>
+  <circle cx="336.3" cy="220" r="4" fill="#A855F7"/>
+  <text x="347.3" y="224.5" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="12.5" fill="#D4D4D8">LLM Agents</text>
+  <rect x="434.3" y="206" width="144.4" height="28" rx="14" fill="#16161B" stroke="#2A2A33"/>
+  <circle cx="449.3" cy="220" r="4" fill="#06B6D4"/>
+  <text x="460.3" y="224.5" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="12.5" fill="#D4D4D8">Data Engineering</text>
+  <rect x="588.7" y="206" width="103.0" height="28" rx="14" fill="#16161B" stroke="#2A2A33"/>
+  <circle cx="603.7" cy="220" r="4" fill="#10B981"/>
+  <text x="614.7" y="224.5" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="12.5" fill="#D4D4D8">Full-Stack</text>
 </svg>

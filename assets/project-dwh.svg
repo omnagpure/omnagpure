@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-labelledby="t d">
+  <title id="t">ERP / CRM Data Warehouse</title>
+  <desc id="d">ERP / CRM Data Warehouse: Two source systems merged into one star schema with the Medallion architecture. Pipeline: Sources (ERP · CRM CSV) → Bronze (raw load) → Silver (cleanse · standardise) → Gold (star schema) → Analytics (customers · sales).</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#141419" stroke-width="1"/></pattern>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#06B6D4"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+    <radialGradient id="glow" cx="88%" cy="0%" r="75%"><stop offset="0" stop-color="#2563EB" stop-opacity=".16"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx="0%" cy="100%" r="60%"><stop offset="0" stop-color="#06B6D4" stop-opacity=".08"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#06B6D4"/></marker>
+    <clipPath id="card"><rect width="900" height="280" rx="16"/></clipPath>
+  </defs>
+  <rect width="900" height="280" rx="16" fill="#0B0B0E"/>
+  <rect width="900" height="280" rx="16" fill="url(#grid)"/>
+  <rect width="900" height="280" rx="16" fill="url(#glow)"/>
+  <rect width="900" height="280" rx="16" fill="url(#glow2)"/>
+  <rect width="900" height="4" fill="url(#acc)" clip-path="url(#card)"/>
+  <rect x=".5" y=".5" width="899" height="279" rx="16" fill="none" stroke="#2A2A33"/>
+  <text x="40" y="54" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" letter-spacing="2.5" fill="#A1A1AA"><tspan fill="#06B6D4" font-weight="700">05</tspan>  ·  DATA ENGINEERING · SQL SERVER</text>
+  <rect x="760" y="36" width="100" height="26" rx="13" fill="#16161B" stroke="#2A2A33"/>
+  <circle cx="774" cy="49" r="3.5" fill="#3B82F6"/>
+  <text x="784" y="53" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11" letter-spacing="1.5" fill="#D4D4D8">COMPLETED</text>
+  <text x="38" y="106" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#FAFAFA">ERP / CRM Data Warehouse</text>
+  <text x="40" y="138" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15.5" fill="#A1A1AA">Two source systems merged into one star schema with the Medallion architecture.</text>
+  <rect x="40.0" y="180" width="146.4" height="72" rx="10" fill="#16161B" stroke="#2A2A33"/>
+  <rect x="54.0" y="195" width="16" height="3" rx="1.5" fill="#06B6D4"/>
+  <text x="76.0" y="200" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="10" fill="#71717A">01</text>
+  <text x="54.0" y="225" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#FAFAFA">Sources</text>
+  <text x="54.0" y="242" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="10.5" fill="#A1A1AA">ERP · CRM CSV</text>
+  <line x1="189.4" y1="216.0" x2="205.4" y2="216.0" stroke="#06B6D4" stroke-opacity=".8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="208.4" y="180" width="146.4" height="72" rx="10" fill="#16161B" stroke="#2A2A33"/>
+  <rect x="222.4" y="195" width="16" height="3" rx="1.5" fill="#B87333"/>
+  <text x="244.4" y="200" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="10" fill="#71717A">02</text>
+  <text x="222.4" y="225" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#FAFAFA">Bronze</text>
+  <text x="222.4" y="242" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="10.5" fill="#A1A1AA">raw load</text>
+  <line x1="357.8" y1="216.0" x2="373.8" y2="216.0" stroke="#06B6D4" stroke-opacity=".8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="376.8" y="180" width="146.4" height="72" rx="10" fill="#16161B" stroke="#2A2A33"/>
+  <rect x="390.8" y="195" width="16" height="3" rx="1.5" fill="#C0C0C0"/>
+  <text x="412.8" y="200" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="10" fill="#71717A">03</text>
+  <text x="390.8" y="225" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#FAFAFA">Silver</text>
+  <text x="390.8" y="242" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="10.5" fill="#A1A1AA">cleanse · standardise</text>
+  <line x1="526.2" y1="216.0" x2="542.2" y2="216.0" stroke="#06B6D4" stroke-opacity=".8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="545.2" y="180" width="146.4" height="72" rx="10" fill="#16161B" stroke="#2A2A33"/>
+  <rect x="559.2" y="195" width="16" height="3" rx="1.5" fill="#D4AF37"/>
+  <text x="581.2" y="200" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="10" fill="#71717A">04</text>
+  <text x="559.2" y="225" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#FAFAFA">Gold</text>
+  <text x="559.2" y="242" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="10.5" fill="#A1A1AA">star schema</text>
+  <line x1="694.6" y1="216.0" x2="710.6" y2="216.0" stroke="#06B6D4" stroke-opacity=".8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="713.6" y="180" width="146.4" height="72" rx="10" fill="#16161B" stroke="#2A2A33"/>
+  <rect x="727.6" y="195" width="16" height="3" rx="1.5" fill="#06B6D4"/>
+  <text x="749.6" y="200" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="10" fill="#71717A">05</text>
+  <text x="727.6" y="225" font-family="'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#FAFAFA">Analytics</text>
+  <text x="727.6" y="242" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="10.5" fill="#A1A1AA">customers · sales</text>
+</svg>

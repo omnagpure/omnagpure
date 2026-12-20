@@ -13,8 +13,14 @@ from html import escape
 MONO = "ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace"
 SANS = "'Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif"
 ACCENT = "#FAFAFA"
-# Monochrome to match the profile banners: light to dark zinc; the last shade is "Other".
-SHADES = ["#FAFAFA", "#A1A1AA", "#D4D4D8", "#71717A", "#E4E4E7", "#3F3F46"]
+# GitHub's own language colours (linguist), so the card reads like GitHub's language bar.
+LANG_COLOURS = {
+    "Python": "#3572A5", "TypeScript": "#3178C6", "JavaScript": "#F1E05A", "PLpgSQL": "#336790",
+    "CSS": "#663399", "TSQL": "#E38C00", "HTML": "#E34C26", "C++": "#F34B7D", "Jupyter Notebook": "#DA5B0B",
+    "Makefile": "#427819", "Dockerfile": "#384D54", "Shell": "#89E051", "SQL": "#E38C00",
+}
+FALLBACK = ["#14B8A6", "#A855F7", "#F97316", "#22C55E", "#EAB308"]
+OTHER = "#52525B"
 MAX_LANGS = 6
 # Notebook file size includes saved outputs and inflates the share, so it is left out.
 EXCLUDE = {"Jupyter Notebook"}
@@ -54,9 +60,9 @@ def render(user, repo_count, totals):
     rest = sum(n for _, n in ranked[MAX_LANGS:])
     if rest:
         top.append(("Other", rest))
-    colors = [SHADES[i % (len(SHADES) - 1)] for i in range(len(top))]
+    colors = [LANG_COLOURS.get(name, FALLBACK[i % len(FALLBACK)]) for i, (name, _) in enumerate(top)]
     if rest:
-        colors[-1] = SHADES[-1]
+        colors[-1] = OTHER
 
     rows = max(1, -(-len(top) // 3))
     w, h, x0, bar_w = 900, 140 + (rows - 1) * 32 + 40, 48, 804
@@ -69,6 +75,9 @@ def render(user, repo_count, totals):
   </defs>
   <rect width="{w}" height="{h}" rx="16" fill="#0B0B0E"/>
   <rect width="{w}" height="{h}" rx="16" fill="url(#grid)"/>
+  <clipPath id="card"><rect width="{w}" height="{h}" rx="16"/></clipPath>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3572A5"/><stop offset=".5" stop-color="#3178C6"/><stop offset="1" stop-color="#F1E05A"/></linearGradient>
+  <rect width="{w}" height="4" fill="url(#acc)" clip-path="url(#card)"/>
   <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="none" stroke="#2A2A33"/>
   <rect x="{x0}" y="40" width="28" height="3" fill="{ACCENT}"/>
   <text x="{x0}" y="72" font-family="{MONO}" font-size="13" letter-spacing="3" fill="#A1A1AA">MOST USED LANGUAGES</text>
