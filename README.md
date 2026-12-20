@@ -1,149 +1,198 @@
-
 <p align="center">
-  <img src="assets/header.svg" alt="Om Nagpure, AI and ML engineering student. Turning messy data into decisions." width="100%">
+  <a href="https://omnagpure.omnagpure111.workers.dev">
+    <img src="assets/header.svg" alt="Om Nagpure, AI and ML engineering student. I build AI tools that are tested, explainable and actually shipped." width="100%">
+  </a>
 </p>
 
 <p align="center">
-  Final-year B.E. in Artificial Intelligence &amp; Machine Learning<br>
-  PES Modern College of Engineering, Pune
+  <a href="https://omnagpure.omnagpure111.workers.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FAFAFA?style=for-the-badge&logo=googlechrome&logoColor=0B0B0E"></a>
+  <a href="https://www.linkedin.com/in/om-nagpure/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:omnagpure111@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <sub>Final-year B.E. in Artificial Intelligence &amp; Machine Learning · PES Modern College of Engineering, Pune · 2023 – 2027</sub>
 </p>
 
 <br>
 
-##  &nbsp;About
+## About
 
-I'm a final-year AI & ML engineering student currently developing an AI-powered Business Intelligence platform using Python. The project focuses on processing raw supply chain data, identifying column semantics, and generating actionable insights through forecasting, anomaly detection and automated reporting.
+I'm a final-year AI & ML engineering student who likes taking an idea all the way to something people can use: a
+business-intelligence platform that turns raw spreadsheets into reports, a team of LLM agents that writes fact-checked
+research, a full-stack community site, and a transformer that catches prompt-injection attacks.
 
-I care about writing maintainable code, testing my implementations and understanding the engineering decisions behind what I build.
+I care about the parts that make software trustworthy: tests, honest evaluation against a baseline, explanations
+for every output, and shipping on free infrastructure so anyone can try it.
 
-Currently strengthening my foundations in data structures, algorithms and software design while looking to gain experience working on real-world engineering problems.
-
-**Education** &nbsp;B.E. AI &amp; ML, 2023 – 2027<br>
-**Focus** &nbsp;Python, Data Structures & Algorithms, Applied Machine Learning
+**See everything, with case studies, on my portfolio → [omnagpure.omnagpure111.workers.dev](https://omnagpure.omnagpure111.workers.dev)**
 
 <br>
 
-##  &nbsp;Tech Stack
+## Tech Stack
 
 <table>
   <tr>
     <td><sub><b>LANGUAGES</b></sub></td>
     <td>
-      <img alt="Python" src="https://img.shields.io/badge/Python-0B0F14?style=flat-square&logo=python&logoColor=3776AB">
-      <img alt="C++" src="https://img.shields.io/badge/C++-0B0F14?style=flat-square&logo=cplusplus&logoColor=00599C">
-      <img alt="SQL" src="https://img.shields.io/badge/SQL-0B0F14?style=flat-square&logo=databricks&logoColor=white">
-      <img alt="HTML" src="https://img.shields.io/badge/HTML-0B0F14?style=flat-square&logo=html5&logoColor=E34F26">
-      <img alt="CSS" src="https://img.shields.io/badge/CSS-0B0F14?style=flat-square&logo=css3&logoColor=1572B6">
+      <img alt="Python" src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white">
+      <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=white">
+      <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=white">
+      <img alt="C++" src="https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus&logoColor=white">
+      <img alt="SQL" src="https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=postgresql&logoColor=white">
     </td>
   </tr>
   <tr>
-    <td><sub><b>DATA &amp; ML</b></sub></td>
+    <td><sub><b>AI &amp; ML</b></sub></td>
     <td>
-      <img alt="Pandas" src="https://img.shields.io/badge/Pandas-0B0F14?style=flat-square&logo=pandas&logoColor=white">
-      <img alt="NumPy" src="https://img.shields.io/badge/NumPy-0B0F14?style=flat-square&logo=numpy&logoColor=4DABCF">
-      <img alt="Scikit-learn" src="https://img.shields.io/badge/scikit--learn-0B0F14?style=flat-square&logo=scikitlearn&logoColor=F7931E">
-      <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-0B0F14?style=flat-square">
-      <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-0B0F14?style=flat-square">
+      <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-18181B?style=flat-square&logo=pytorch&logoColor=white">
+      <img alt="Hugging Face Transformers" src="https://img.shields.io/badge/Transformers-18181B?style=flat-square&logo=huggingface&logoColor=white">
+      <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-18181B?style=flat-square&logo=langchain&logoColor=white">
+      <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-18181B?style=flat-square&logo=scikitlearn&logoColor=white">
+      <img alt="Pandas" src="https://img.shields.io/badge/Pandas-18181B?style=flat-square&logo=pandas&logoColor=white">
+      <img alt="NumPy" src="https://img.shields.io/badge/NumPy-18181B?style=flat-square&logo=numpy&logoColor=white">
+      <img alt="Statsmodels" src="https://img.shields.io/badge/Statsmodels-18181B?style=flat-square">
     </td>
   </tr>
   <tr>
-    <td><sub><b>APPS &amp; DATABASE</b></sub></td>
+    <td><sub><b>WEB &amp; APPS</b></sub></td>
     <td>
-      <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-0B0F14?style=flat-square&logo=streamlit&logoColor=FF4B4B">
-      <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-0B0F14?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927">
+      <img alt="Next.js" src="https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=white">
+      <img alt="React" src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=white">
+      <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-18181B?style=flat-square&logo=tailwindcss&logoColor=white">
+      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=white">
+      <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-18181B?style=flat-square&logo=streamlit&logoColor=white">
+      <img alt="Gradio" src="https://img.shields.io/badge/Gradio-18181B?style=flat-square&logo=gradio&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>DATA &amp; CLOUD</b></sub></td>
+    <td>
+      <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=white">
+      <img alt="Supabase" src="https://img.shields.io/badge/Supabase-18181B?style=flat-square&logo=supabase&logoColor=white">
+      <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-18181B?style=flat-square&logo=microsoftsqlserver&logoColor=white">
+      <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-18181B?style=flat-square&logo=cloudflare&logoColor=white">
+      <img alt="Render" src="https://img.shields.io/badge/Render-18181B?style=flat-square&logo=render&logoColor=white">
     </td>
   </tr>
   <tr>
     <td><sub><b>TOOLS</b></sub></td>
     <td>
-      <img alt="Git" src="https://img.shields.io/badge/Git-0B0F14?style=flat-square&logo=git&logoColor=F05032">
-      <img alt="GitHub" src="https://img.shields.io/badge/GitHub-0B0F14?style=flat-square&logo=github&logoColor=white">
-      <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-0B0F14?style=flat-square&logo=visualstudiocode&logoColor=007ACC">
-      <img alt="Jupyter Notebook" src="https://img.shields.io/badge/Jupyter-0B0F14?style=flat-square&logo=jupyter&logoColor=F37626">
+      <img alt="Git" src="https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white">
+      <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-18181B?style=flat-square&logo=githubactions&logoColor=white">
+      <img alt="pytest" src="https://img.shields.io/badge/pytest-18181B?style=flat-square&logo=pytest&logoColor=white">
+      <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-18181B?style=flat-square&logo=visualstudiocode&logoColor=white">
+      <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-18181B?style=flat-square&logo=jupyter&logoColor=white">
     </td>
   </tr>
 </table>
 
-<sub>Core Concepts: Data Structures &amp; Algorithms · Object-Oriented Programming · DBMS · ETL · Data Modeling</sub>
-
 <br>
 
-##  &nbsp;Projects
+## Featured Projects
 
 <a href="https://github.com/omnagpure/AI-Business-Intelligence-Platform">
-  <img src="assets/project-bi.svg" alt="AI Business Intelligence Platform pipeline: ingest, clean, understand, analyse, report." width="100%">
+  <img src="assets/project-vesper.svg" alt="Vesper pipeline: ingest, clean, understand, analyse, report." width="100%">
 </a>
 
-An end-to-end supply chain analytics app. It cleans raw CSV / Excel data and produces KPIs, an interactive dashboard and PDF / HTML reports. It runs locally and needs no external AI API.
+An AI business-intelligence platform that takes a raw business dataset from upload to a finished report. It runs
+locally, needs no paid AI API, and every number on screen is computed from the uploaded data.
 
-- **Understands the data it's given.** A column-meaning detector combines rules with a TF-IDF and Logistic Regression model, then infers the business domain.
-- **Analysis layer.** Holt-Winters / ARIMA forecasting, Isolation Forest anomaly detection and KMeans supplier segmentation.
-- **Explainable output.** A rule-based insight engine links every recommendation to its evidence.
-- **Tested.** 300+ pytest tests; validated on a 180k-row dataset.
+- **Understands its data:** a column-meaning detector combines rules with a TF-IDF + Logistic Regression model, then infers the business domain.
+- **Analysis layer:** Holt-Winters / ARIMA forecasting with rolling-origin validation, Isolation Forest anomaly detection, K-Means segmentation and Random Forest driver analysis.
+- **Explainable and tested:** every insight cites its evidence; 300+ pytest tests, validated on a 180k-row supply-chain dataset.
 
-<sub>`Python` · `Streamlit` · `pandas` · `scikit-learn` · `statsmodels` · `ReportLab` · `pytest`</sub><br>
-**[View repository →](https://github.com/omnagpure/AI-Business-Intelligence-Platform)**
-
-<!--
-  Screenshot slot: only add a real capture of the running app, e.g.
-  <img src="https://raw.githubusercontent.com/omnagpure/AI-Business-Intelligence-Platform/main/docs/screenshots/dashboard.png" alt="Dashboard view of the platform" width="100%">
--->
+<sub>`Python` · `Streamlit` · `pandas` · `scikit-learn` · `statsmodels` · `Plotly` · `ReportLab` · `pytest`</sub><br>
+**[Repository →](https://github.com/omnagpure/AI-Business-Intelligence-Platform)**
 
 <br>
 
-<img src="assets/project-dwh.svg" alt="Medallion data warehouse: ERP and CRM sources flow through Bronze, Silver and Gold layers into SQL views." width="100%">
-
-A data warehouse in SQL Server built on the Medallion architecture, with ETL pipelines that load ERP and CRM source data.
-
-- Bronze (raw), Silver (cleaned) and Gold (analysis-ready) layers.
-- ETL that cleans, standardises and integrates data across layers.
-- SQL views for customer behaviour, product performance and sales trends.
-
-<sub>`SQL Server` · `SQL` · `ETL` · `Data Modeling`</sub><br>
-**[View repository →](https://github.com/omnagpure/Data-Warehouse-Analytics-Project)**
-
-<br>
-
-<br>
-
-<a href="https://www.servicegurusolutions.com">
-  <img src="assets/project-serviceguru.svg" alt="Service Guru Solutions client website, shown as desktop, tablet and phone layouts." width="100%">
+<a href="https://multi-agent-research-assistant.omnagpure111.workers.dev/">
+  <img src="assets/project-research.svg" alt="Multi-Agent Research Assistant: Planner, Researcher, Writer and Critic agents, with the Critic sending drafts back to the Writer up to twice." width="100%">
 </a>
 
-A responsive website built for a client, published on a live domain via Hostinger. The layout adapts across phones, tablets and desktops.
+Type a topic and four LangGraph agents plan, research, write and fact-check a short report in which every claim links
+to the web page it came from. You watch each agent step live in the browser.
 
-<sub>`HTML` · `CSS`</sub><br>
-**[Visit site →](https://www.servicegurusolutions.com)**
+- **Fact-checking Critic:** rule checks catch fake citations and uncited figures; an LLM check confirms each passage supports its claim. Weak drafts go back to the Writer, at most twice.
+- **Live progress:** FastAPI streams one Server-Sent Event per agent step to a Next.js page.
+- **Tested offline:** 69 tests run with a fake LLM and fake search, so no API key is needed. Runs entirely on free tiers.
+
+<sub>`Python` · `LangGraph` · `FastAPI` · `Next.js` · `TypeScript` · `Groq` · `scikit-learn` · `pytest`</sub><br>
+**[Live demo →](https://multi-agent-research-assistant.omnagpure111.workers.dev/)** &nbsp;·&nbsp; **[Repository →](https://github.com/omnagpure/Multi-Agent-Research-Assistant-)**
 
 <br>
 
-##  &nbsp;Currently Learning
+<a href="https://zombified.zdiary.workers.dev/">
+  <img src="assets/project-zombified.svg" alt="Zombified architecture: Next.js on Cloudflare Workers with Supabase auth and PostgreSQL." width="100%">
+</a>
 
-- **C++** — data structures and algorithms
-- **Python** — application development
-- **Software engineering** — fundamentals and testing practice
-- **Applied AI / ML** — turning models into usable tools
+A full-stack community website where people write, share and discover zombie stories, with accounts, feeds, tags,
+search, comments, likes and follows.
+
+- **Full-stack on free tiers:** server-rendered Next.js built with OpenNext and deployed to Cloudflare Workers.
+- **Real backend:** Supabase Auth and PostgreSQL, with the schema managed as versioned SQL migrations.
+- **Social features:** Popular, New, Top and Following feeds, tag pages and story search.
+
+<sub>`Next.js` · `TypeScript` · `Tailwind CSS` · `Supabase` · `PostgreSQL` · `Cloudflare Workers`</sub><br>
+**[Live site →](https://zombified.zdiary.workers.dev/)** &nbsp;·&nbsp; **[Repository →](https://github.com/omnagpure/zombified)**
+
+<br>
+
+<a href="https://github.com/omnagpure/prompt_injector_dectector">
+  <img src="assets/project-injection.svg" alt="Prompt-Injection Detector pipeline: prompt, tokenize, multilingual DistilBERT, verdict, word-level explanation." width="100%">
+</a>
+
+A fine-tuned multilingual DistilBERT that flags prompt-injection attacks (*"ignore all previous instructions…"*) in
+user input, emails and web pages before they reach an LLM app, and highlights the words behind each decision.
+
+- **Beats the baseline:** test F1 0.868 → 0.957 and recall 0.767 → 0.917 over TF-IDF + Logistic Regression, with zero false alarms on the test set. 18 ms per prompt on CPU.
+- **Multilingual:** catches English, German and Hindi / Hinglish attacks, including role-play and attacks hidden inside pasted documents.
+- **Honest evaluation:** a hand-written stress test, and retraining experiments judged against a rule fixed in advance.
+
+<sub>`Python` · `PyTorch` · `Transformers` · `scikit-learn` · `Gradio` · `pytest`</sub><br>
+**[Repository →](https://github.com/omnagpure/prompt_injector_dectector)**
+
+<br>
+
+## More Projects
+
+| Project | What it is | Stack | Link |
+|---|---|---|---|
+| **ERP / CRM Data Warehouse** | SQL Server warehouse on the Medallion architecture (Bronze → Silver → Gold) with ETL and analytics views | `SQL Server` `T-SQL` `ETL` | [Repository](https://github.com/omnagpure/Data-Warehouse-Analytics-Project) |
+| **ServiceGuru Solutions** | Responsive website for a services company, live on the client's own domain with an online booking form | `React` `Vite` `Tailwind` | [Live site](https://www.servicegurusolutions.com) |
+| **AI Product Photographer** *(in progress)* | SDXL fine-tuned with DreamBooth + LoRA to turn product photos into studio shots, comparing three ways to keep the product faithful | `PyTorch` `Diffusers` `LoRA` | [Repository](https://github.com/omnagpure/AI-product-photographer) |
+| **AskBot** | Streaming web chatbot on Google Gemini with retries, rate limiting and a light / dark theme | `Flask` `Gemini API` | [Repository](https://github.com/omnagpure/chatbot) |
+
+<br>
+
+## Currently Learning
+
+- **Applied AI / ML:** turning models into tools people can use and trust
+- **C++:** data structures and algorithms
+- **Software engineering:** design, testing and deployment
 
 <sub>Certifications: C++ Training and Python for Machine Learning (Spoken Tutorial Project, IIT Bombay) · Introduction to TensorFlow for AI, ML &amp; Deep Learning (DeepLearning.AI)</sub>
 
 <br>
 
-##  &nbsp;Statistics
+## GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/omnagpure">
+  <a href="https://github.com/omnagpure?tab=repositories">
     <img src="assets/stats.svg" alt="Most used languages across Om Nagpure's public GitHub repositories" width="100%">
   </a>
 </p>
 
 <br>
 
+## Connect
 
-##  &nbsp;Connect
+<a href="https://omnagpure.omnagpure111.workers.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FAFAFA?style=for-the-badge&logo=googlechrome&logoColor=0B0B0E"></a>
+<a href="https://www.linkedin.com/in/om-nagpure/"><img alt="Om Nagpure on LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://www.instagram.com/lazyomfornow/"><img alt="Om Nagpure on Instagram" src="https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=white"></a>
+<a href="mailto:omnagpure111@gmail.com"><img alt="Email Om Nagpure" src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
-<a href="https://www.linkedin.com/in/om-nagpure/"><img alt="Om Nagpure on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B0F14?style=for-the-badge&logo=linkedin&logoColor=2DD4BF"></a>
-<a href="https://www.instagram.com/lazyomfornow/"><img alt="Om Nagpure on Instagram" src="https://img.shields.io/badge/Instagram-0B0F14?style=for-the-badge&logo=instagram&logoColor=2DD4BF"></a>
-<a href="mailto:omnagpure111@gmail.com"><img alt="Email Om Nagpure" src="https://img.shields.io/badge/Email-0B0F14?style=for-the-badge&logo=gmail&logoColor=2DD4BF"></a>
 <br>
 
 <p align="center">

@@ -12,8 +12,9 @@ from html import escape
 
 MONO = "ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace"
 SANS = "'Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif"
-TEAL = "#2DD4BF"
-SHADES = ["#2DD4BF", "#14B8A6", "#5EEAD4", "#0D9488", "#99F6E4", "#475569"]
+ACCENT = "#FAFAFA"
+# Monochrome to match the profile banners: light to dark zinc; the last shade is "Other".
+SHADES = ["#FAFAFA", "#A1A1AA", "#D4D4D8", "#71717A", "#E4E4E7", "#3F3F46"]
 MAX_LANGS = 6
 # Notebook file size includes saved outputs and inflates the share, so it is left out.
 EXCLUDE = {"Jupyter Notebook"}
@@ -63,18 +64,18 @@ def render(user, repo_count, totals):
   <title id="t">Most used languages</title>
   <desc id="d">{escape(", ".join(f"{k} {v*100/total:.0f}%" for k, v in top)) or "No language data yet"} across {repo_count} public repositories by {escape(user)}.</desc>
   <defs>
-    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#131A22" stroke-width="1"/></pattern>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#141419" stroke-width="1"/></pattern>
     <clipPath id="bar"><rect x="{x0}" y="92" width="{bar_w}" height="12" rx="6"/></clipPath>
   </defs>
-  <rect width="{w}" height="{h}" rx="16" fill="#0B0F14"/>
+  <rect width="{w}" height="{h}" rx="16" fill="#0B0B0E"/>
   <rect width="{w}" height="{h}" rx="16" fill="url(#grid)"/>
-  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="none" stroke="#1B2430"/>
-  <rect x="{x0}" y="40" width="28" height="3" fill="{TEAL}"/>
-  <text x="{x0}" y="72" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{TEAL}">MOST USED LANGUAGES</text>
-  <text x="{w-x0}" y="72" text-anchor="end" font-family="{MONO}" font-size="13" fill="#5B6773">{repo_count} public repositories</text>
+  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="none" stroke="#2A2A33"/>
+  <rect x="{x0}" y="40" width="28" height="3" fill="{ACCENT}"/>
+  <text x="{x0}" y="72" font-family="{MONO}" font-size="13" letter-spacing="3" fill="#A1A1AA">MOST USED LANGUAGES</text>
+  <text x="{w-x0}" y="72" text-anchor="end" font-family="{MONO}" font-size="13" fill="#71717A">{repo_count} public repositories</text>
 ''']
     if not top:
-        out.append(f'  <text x="{x0}" y="130" font-family="{SANS}" font-size="16" fill="#8B98A5">No language data yet.</text>\n</svg>\n')
+        out.append(f'  <text x="{x0}" y="130" font-family="{SANS}" font-size="16" fill="#A1A1AA">No language data yet.</text>\n</svg>\n')
         return "".join(out)
 
     x = float(x0)
@@ -90,8 +91,8 @@ def render(user, repo_count, totals):
         cx = x0 + (i % cols) * 270
         cy = 140 + (i // cols) * 32
         out.append(f'  <circle cx="{cx+5}" cy="{cy-5}" r="5" fill="{colors[i]}"/>\n')
-        out.append(f'  <text x="{cx+18}" y="{cy}" font-family="{SANS}" font-size="16" font-weight="600" fill="#E6EDF3">{escape(name)}</text>\n')
-        out.append(f'  <text x="{cx+18+len(name)*10.5+12:.0f}" y="{cy}" font-family="{MONO}" font-size="14" fill="#8B98A5">{n*100/total:.1f}%</text>\n')
+        out.append(f'  <text x="{cx+18}" y="{cy}" font-family="{SANS}" font-size="16" font-weight="600" fill="#FAFAFA">{escape(name)}</text>\n')
+        out.append(f'  <text x="{cx+18+len(name)*10.5+12:.0f}" y="{cy}" font-family="{MONO}" font-size="14" fill="#A1A1AA">{n*100/total:.1f}%</text>\n')
     out.append("</svg>\n")
     return "".join(out)
 
