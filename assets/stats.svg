@@ -8,40 +8,40 @@
   <rect width="900" height="244" rx="16" fill="#0B0B0E"/>
   <rect width="900" height="244" rx="16" fill="url(#grid)"/>
   <clipPath id="card"><rect width="900" height="244" rx="16"/></clipPath>
-  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3572A5"/><stop offset=".5" stop-color="#3178C6"/><stop offset="1" stop-color="#F1E05A"/></linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FAFAFA"/><stop offset="1" stop-color="#71717A"/></linearGradient>
   <rect width="900" height="4" fill="url(#acc)" clip-path="url(#card)"/>
   <rect x="0.5" y="0.5" width="899" height="243" rx="16" fill="none" stroke="#2A2A33"/>
   <rect x="48" y="40" width="28" height="3" fill="#FAFAFA"/>
   <text x="48" y="72" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" letter-spacing="3" fill="#A1A1AA">MOST USED LANGUAGES</text>
   <text x="852" y="72" text-anchor="end" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" fill="#71717A">11 public repositories</text>
   <g clip-path="url(#bar)">
-    <rect x="48.0" y="92" width="612.5" height="12" fill="#3572A5"/>
-    <rect x="660.0" y="92" width="105.3" height="12" fill="#3178C6"/>
-    <rect x="764.8" y="92" width="44.0" height="12" fill="#F1E05A"/>
-    <rect x="808.3" y="92" width="18.7" height="12" fill="#336790"/>
-    <rect x="826.5" y="92" width="13.9" height="12" fill="#663399"/>
-    <rect x="840.0" y="92" width="7.5" height="12" fill="#E38C00"/>
-    <rect x="847.0" y="92" width="5.5" height="12" fill="#52525B"/>
+    <rect x="48.0" y="92" width="612.5" height="12" fill="#FAFAFA"/>
+    <rect x="660.0" y="92" width="105.3" height="12" fill="#A1A1AA"/>
+    <rect x="764.8" y="92" width="44.0" height="12" fill="#D4D4D8"/>
+    <rect x="808.3" y="92" width="18.7" height="12" fill="#71717A"/>
+    <rect x="826.5" y="92" width="13.9" height="12" fill="#E4E4E7"/>
+    <rect x="840.0" y="92" width="7.5" height="12" fill="#52525B"/>
+    <rect x="847.0" y="92" width="5.5" height="12" fill="#3F3F46"/>
   </g>
-  <circle cx="53" cy="135" r="5" fill="#3572A5"/>
+  <circle cx="53" cy="135" r="5" fill="#FAFAFA"/>
   <text x="66" y="140" font-family="'Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#FAFAFA">Python</text>
   <text x="141" y="140" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#A1A1AA">76.1%</text>
-  <circle cx="323" cy="135" r="5" fill="#3178C6"/>
+  <circle cx="323" cy="135" r="5" fill="#A1A1AA"/>
   <text x="336" y="140" font-family="'Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#FAFAFA">TypeScript</text>
   <text x="453" y="140" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#A1A1AA">13.0%</text>
-  <circle cx="593" cy="135" r="5" fill="#F1E05A"/>
+  <circle cx="593" cy="135" r="5" fill="#D4D4D8"/>
   <text x="606" y="140" font-family="'Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#FAFAFA">JavaScript</text>
   <text x="723" y="140" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#A1A1AA">5.4%</text>
-  <circle cx="53" cy="167" r="5" fill="#336790"/>
+  <circle cx="53" cy="167" r="5" fill="#71717A"/>
   <text x="66" y="172" font-family="'Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#FAFAFA">PLpgSQL</text>
   <text x="152" y="172" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#A1A1AA">2.3%</text>
-  <circle cx="323" cy="167" r="5" fill="#663399"/>
+  <circle cx="323" cy="167" r="5" fill="#E4E4E7"/>
   <text x="336" y="172" font-family="'Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#FAFAFA">CSS</text>
   <text x="380" y="172" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#A1A1AA">1.7%</text>
-  <circle cx="593" cy="167" r="5" fill="#E38C00"/>
+  <circle cx="593" cy="167" r="5" fill="#52525B"/>
   <text x="606" y="172" font-family="'Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#FAFAFA">TSQL</text>
   <text x="660" y="172" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#A1A1AA">0.9%</text>
-  <circle cx="53" cy="199" r="5" fill="#52525B"/>
+  <circle cx="53" cy="199" r="5" fill="#3F3F46"/>
   <text x="66" y="204" font-family="'Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#FAFAFA">Other</text>
   <text x="130" y="204" font-family="ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#A1A1AA">0.6%</text>
 </svg>

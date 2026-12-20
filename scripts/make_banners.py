@@ -1,7 +1,7 @@
 """Generate the SVG header, project banners and link badges used in README.md.
 
 Edit the HEADER / PROJECTS / BADGES data below and run:  python scripts/make_banners.py
-Standard library only. Dark zinc base with one accent gradient per project (the same accents as the portfolio).
+Standard library only. Monochrome: zinc greys on near-black, matching the portfolio's dark theme.
 Coloured brand icons in assets/icons/ come from skillicons.dev.
 """
 import base64
@@ -16,27 +16,27 @@ BG, GRID, LINE = "#0B0B0E", "#141419", "#2A2A33"
 SURFACE, INK, INK2, MUTED, DIM = "#16161B", "#FAFAFA", "#D4D4D8", "#A1A1AA", "#71717A"
 SANS = "'Space Grotesk','Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace"
-STATUS = {"LIVE": "#22C55E", "IN DEVELOPMENT": "#F59E0B", "COMPLETED": "#3B82F6"}
+STATUS = {}  # status dots use the neutral ink colour
 
 HEADER = {
     "name": "Om Nagpure",
     "eyebrow": "AI & ML ENGINEERING STUDENT  ·  PUNE, INDIA",
     "tagline": "I build AI tools that are tested, explainable and actually shipped.",
-    "chips": [("Applied ML", "#3B82F6"), ("LLM Agents", "#A855F7"),
-              ("Data Engineering", "#06B6D4"), ("Full-Stack", "#10B981")],
+    "chips": [("Applied ML", "#FAFAFA"), ("LLM Agents", "#FAFAFA"),
+              ("Data Engineering", "#FAFAFA"), ("Full-Stack", "#FAFAFA")],
 }
 
 PROJECTS = [
     {
         "file": "project-vesper.svg", "index": "01", "category": "AI / ML · BUSINESS INTELLIGENCE",
-        "status": "IN DEVELOPMENT", "title": "Vesper", "accent": ("#3B82F6", "#8B5CF6"),
+        "status": "IN DEVELOPMENT", "title": "Vesper", "accent": ("#FAFAFA", "#71717A"),
         "subtitle": "Upload a business dataset, get KPIs, forecasts, anomalies and a finished report.",
         "steps": [("Ingest", "CSV · Excel"), ("Clean", "quality log"), ("Understand", "column roles"),
                   ("Analyse", "forecast · anomalies"), ("Report", "PDF · HTML")],
     },
     {
         "file": "project-research.svg", "index": "02", "category": "AI / ML · MULTI-AGENT LLM",
-        "status": "LIVE", "title": "Multi-Agent Research Assistant", "accent": ("#8B5CF6", "#D946EF"),
+        "status": "LIVE", "title": "Multi-Agent Research Assistant", "accent": ("#FAFAFA", "#71717A"),
         "subtitle": "Four agents plan, research, write and fact-check a report with cited sources.",
         "steps": [("Planner", "sub-questions"), ("Researcher", "search · TF-IDF"), ("Writer", "cited draft"),
                   ("Critic", "fact-check"), ("Report", "sources · Markdown")],
@@ -44,25 +44,24 @@ PROJECTS = [
     },
     {
         "file": "project-zombified.svg", "index": "03", "category": "FULL-STACK · WEB",
-        "status": "LIVE", "title": "Zombified", "accent": ("#10B981", "#14B8A6"),
+        "status": "LIVE", "title": "Zombified", "accent": ("#FAFAFA", "#71717A"),
         "subtitle": "A community platform to write, share and discover zombie stories.",
         "steps": [("Next.js", "App Router · TS"), ("Cloudflare", "Workers · edge"), ("Supabase", "auth · sessions"),
                   ("PostgreSQL", "stories · likes"), ("Feeds", "tags · search")],
     },
     {
         "file": "project-injection.svg", "index": "04", "category": "AI / ML · LLM SECURITY",
-        "status": "COMPLETED", "title": "Prompt-Injection Detector", "accent": ("#F43F5E", "#F97316"),
+        "status": "COMPLETED", "title": "Prompt-Injection Detector", "accent": ("#FAFAFA", "#71717A"),
         "subtitle": "A fine-tuned transformer that screens prompts before they reach an LLM.",
         "steps": [("Prompt", "user · email · web"), ("Tokenize", "≤ 256 tokens"), ("DistilBERT", "multilingual"),
                   ("Verdict", "P(injection)"), ("Explain", "word signals")],
     },
     {
         "file": "project-dwh.svg", "index": "05", "category": "DATA ENGINEERING · SQL SERVER",
-        "status": "COMPLETED", "title": "ERP / CRM Data Warehouse", "accent": ("#06B6D4", "#2563EB"),
+        "status": "COMPLETED", "title": "ERP / CRM Data Warehouse", "accent": ("#FAFAFA", "#71717A"),
         "subtitle": "Two source systems merged into one star schema with the Medallion architecture.",
         "steps": [("Sources", "ERP · CRM CSV"), ("Bronze", "raw load"), ("Silver", "cleanse · standardise"),
                   ("Gold", "star schema"), ("Analytics", "customers · sales")],
-        "swatches": {1: "#B87333", 2: "#C0C0C0", 3: "#D4AF37"},  # bronze, silver, gold markers
     },
 ]
 
@@ -84,9 +83,9 @@ def frame(w, h, title, desc, accent=None, glow=True):
         '  <defs>',
         f'    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="{GRID}" stroke-width="1"/></pattern>',
         f'    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{a1}"/><stop offset="1" stop-color="{a2}"/></linearGradient>',
-        f'    <radialGradient id="glow" cx="88%" cy="0%" r="75%"><stop offset="0" stop-color="{a2}" stop-opacity=".16"/>'
+        f'    <radialGradient id="glow" cx="88%" cy="0%" r="75%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".06"/>'
         f'<stop offset="1" stop-color="{a2}" stop-opacity="0"/></radialGradient>',
-        f'    <radialGradient id="glow2" cx="0%" cy="100%" r="60%"><stop offset="0" stop-color="{a1}" stop-opacity=".08"/>'
+        f'    <radialGradient id="glow2" cx="0%" cy="100%" r="60%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".03"/>'
         f'<stop offset="1" stop-color="{a1}" stop-opacity="0"/></radialGradient>',
         f'    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">'
         f'<path d="M0 0L10 5L0 10z" fill="{a1}"/></marker>',
@@ -109,9 +108,9 @@ def header() -> str:
     out = frame(w, h, f"{HEADER['name']}, AI and ML engineering student", HEADER["tagline"], glow=False)
     out[3:3] = [  # extra gradients for the aurora
         '  <defs>',
-        '    <radialGradient id="au1" cx="18%" cy="10%" r="55%"><stop offset="0" stop-color="#14B8A6" stop-opacity=".22"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></radialGradient>',
-        '    <radialGradient id="au2" cx="85%" cy="95%" r="55%"><stop offset="0" stop-color="#F97316" stop-opacity=".16"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>',
-        '    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14B8A6"/><stop offset=".5" stop-color="#3B82F6"/><stop offset="1" stop-color="#A855F7"/></linearGradient>',
+        '    <radialGradient id="au1" cx="18%" cy="10%" r="55%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".07"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>',
+        '    <radialGradient id="au2" cx="85%" cy="95%" r="55%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".04"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>',
+        '    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#71717A"/><stop offset=".5" stop-color="#FAFAFA"/><stop offset="1" stop-color="#71717A"/></linearGradient>',
         '  </defs>',
     ]
     out += [
