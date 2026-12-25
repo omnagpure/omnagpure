@@ -106,6 +106,18 @@ locally, needs no paid AI API, and every number on screen is computed from the u
 
 <br>
 
+### ResearchLens
+
+Compare two to five research papers side by side. Ask a question, see what each paper reports, and open a citation to read the highlighted passage in its original table or paragraph.
+
+- Search for exact terms with BM25 or related concepts with Gemini embeddings in Qdrant.
+- Read scanned papers using English OCR and keep the PDF library in the browser with IndexedDB.
+
+<sub>`React` · `TypeScript` · `Python` · `FastAPI` · `Gemini` · `Qdrant`</sub><br>
+**[Live demo →](https://research-lens-flame.vercel.app/)** &nbsp;·&nbsp; **[Repository →](https://github.com/omnagpure/ResearchLens)**
+
+<br>
+
 <a href="https://multi-agent-research-assistant.omnagpure111.workers.dev/">
   <img src="assets/project-research.svg" alt="Multi-Agent Research Assistant: Planner, Researcher, Writer and Critic agents, with the Critic sending drafts back to the Writer up to twice." width="100%">
 </a>
