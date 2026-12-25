@@ -106,12 +106,16 @@ locally, needs no paid AI API, and every number on screen is computed from the u
 
 <br>
 
-### ResearchLens
+<a href="https://research-lens-flame.vercel.app/">
+  <img src="assets/project-researchlens.svg" alt="ResearchLens compares research papers and highlights cited passages in the original PDFs." width="100%">
+</a>
 
-Compare two to five research papers side by side. Ask a question, see what each paper reports, and open a citation to read the highlighted passage in its original table or paragraph.
+Ask a question across two to five research papers. ResearchLens shows what each paper reports side by side.
+Click a citation to see the highlighted passage in its original table or paragraph.
 
-- Search for exact terms with BM25 or related concepts with Gemini embeddings in Qdrant.
-- Read scanned papers using English OCR and keep the PDF library in the browser with IndexedDB.
+- **Hybrid search** combines exact keyword matches from BM25 with semantic matches from Gemini embeddings in Qdrant.
+- **Scanned PDFs** become searchable through OCR for printed English text.
+- **Citation checks** matched all 20 displayed quotations to their source pages in a 34-question evaluation.
 
 <sub>`React` · `TypeScript` · `Python` · `FastAPI` · `Gemini` · `Qdrant`</sub><br>
 **[Live demo →](https://research-lens-flame.vercel.app/)** &nbsp;·&nbsp; **[Repository →](https://github.com/omnagpure/ResearchLens)**

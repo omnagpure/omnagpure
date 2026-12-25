@@ -35,7 +35,14 @@ PROJECTS = [
                   ("Analyse", "forecast · anomalies"), ("Report", "PDF · HTML")],
     },
     {
-        "file": "project-research.svg", "index": "02", "category": "AI / ML · MULTI-AGENT LLM",
+        "file": "project-researchlens.svg", "index": "02", "category": "AI / ML · DOCUMENT SEARCH",
+        "status": "LIVE", "title": "ResearchLens", "accent": ("#FAFAFA", "#71717A"),
+        "subtitle": "Compare research papers side by side and trace each citation to the original PDF.",
+        "steps": [("Upload", "2–5 papers"), ("Extract", "text · OCR"), ("Search", "BM25 · embeddings"),
+                  ("Compare", "by paper"), ("Verify", "page highlights")],
+    },
+    {
+        "file": "project-research.svg", "index": "03", "category": "AI / ML · MULTI-AGENT LLM",
         "status": "LIVE", "title": "Multi-Agent Research Assistant", "accent": ("#FAFAFA", "#71717A"),
         "subtitle": "Four agents plan, research, write and fact-check a report with cited sources.",
         "steps": [("Planner", "sub-questions"), ("Researcher", "search · TF-IDF"), ("Writer", "cited draft"),
@@ -43,21 +50,21 @@ PROJECTS = [
         "loop": (3, 2, "revise ≤ 2×"),  # arrow from step 3 (Critic) back to step 2 (Writer), 0-based
     },
     {
-        "file": "project-zombified.svg", "index": "03", "category": "FULL-STACK · WEB",
+        "file": "project-zombified.svg", "index": "04", "category": "FULL-STACK · WEB",
         "status": "LIVE", "title": "Zombified", "accent": ("#FAFAFA", "#71717A"),
         "subtitle": "A community platform to write, share and discover zombie stories.",
         "steps": [("Next.js", "App Router · TS"), ("Cloudflare", "Workers · edge"), ("Supabase", "auth · sessions"),
                   ("PostgreSQL", "stories · likes"), ("Feeds", "tags · search")],
     },
     {
-        "file": "project-injection.svg", "index": "04", "category": "AI / ML · LLM SECURITY",
+        "file": "project-injection.svg", "index": "05", "category": "AI / ML · LLM SECURITY",
         "status": "COMPLETED", "title": "Prompt-Injection Detector", "accent": ("#FAFAFA", "#71717A"),
         "subtitle": "A fine-tuned transformer that screens prompts before they reach an LLM.",
         "steps": [("Prompt", "user · email · web"), ("Tokenize", "≤ 256 tokens"), ("DistilBERT", "multilingual"),
                   ("Verdict", "P(injection)"), ("Explain", "word signals")],
     },
     {
-        "file": "project-dwh.svg", "index": "05", "category": "DATA ENGINEERING · SQL SERVER",
+        "file": "project-dwh.svg", "index": "06", "category": "DATA ENGINEERING · SQL SERVER",
         "status": "COMPLETED", "title": "ERP / CRM Data Warehouse", "accent": ("#FAFAFA", "#71717A"),
         "subtitle": "Two source systems merged into one star schema with the Medallion architecture.",
         "steps": [("Sources", "ERP · CRM CSV"), ("Bronze", "raw load"), ("Silver", "cleanse · standardise"),
